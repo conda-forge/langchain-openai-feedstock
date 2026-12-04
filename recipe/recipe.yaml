@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 1.8.5
+  version: "1.8.6"
 
 package:
   name: langchain-openai
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/l/langchain-openai/langchain_openai-${{ version }}.tar.gz
-  sha256: 53f2612f61290edc115712a887e384dac9984783689d2e2b4ca7fbc75c1e0e64
+  sha256: 814bd2bdc1c5fb64d5a1b063f9b50af0ad74c677bb53a660bded6d891a5a3a53
 
 build:
   number: 0
@@ -24,7 +24,7 @@ requirements:
   run:
     - certifi >=2024.6.2
     - python >=${{ python_min }}
-    - langchain-core >=1.8.4,<2.0.0
+    - langchain-core <2.0.0,>=1.9.0
     - openai >=2.45.0
     - tiktoken >=0.7.0
 tests:
