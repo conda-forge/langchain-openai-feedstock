@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.8.9"
+  version: "1.8.10"
 
 package:
   name: langchain-openai
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/l/langchain-openai/langchain_openai-${{ version }}.tar.gz
-  sha256: 3a66b97512982f5829976f4aa7556cf777db8666db9e4be9ac5616a897ff6fb3
+  sha256: 10417aff6366a9852cfb779ac657640a088344dab43a6273f5c8858dab801622
 
 build:
   number: 0
